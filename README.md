@@ -89,3 +89,33 @@ Invitamos a todas las personas y organizaciones que creen en el conocimiento lib
 ---
 
 > "El conocimiento compartido es poder multiplicado."
+
+---
+
+## Repository guide (English)
+
+This repository contains the community manifesto above and two older technical
+areas. They are reference and learning material; neither should be treated as a
+currently verified production installation.
+
+| Path | Contents |
+| --- | --- |
+| `openshift-tasks/` | A legacy JBoss EAP / Java EE 7 tasks web application (`pom.xml`, WAR packaging) with JPA, JAX-RS, EJB/CDI, a PatternFly web UI, and JUnit, Mockito and Arquillian tests. Its original instructions are in `openshift-tasks/README.adoc`. |
+| `ocp-okd-install.md` | Historical notes for preparing a RHEL 7 bastion host for an OpenShift 3.11-era installation, including subscription-manager and repository setup. Product versions, pools and repository names must be checked against current Red Hat documentation before use. |
+
+### Exploring the tasks application
+
+```bash
+git clone https://github.com/psehgaft/OpenCommunity.git
+cd OpenCommunity/openshift-tasks
+```
+
+Read `README.adoc` before building. The Maven project targets the JBoss EAP
+Java EE 7 generation and includes old Nexus settings and deployment plugins, so
+a modern JDK or repository may require dependency and plugin updates. This
+documentation change does not claim that the application currently compiles or
+deploys; that needs a separate build verification.
+
+### License
+
+Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
